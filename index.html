@@ -134,7 +134,7 @@
         </form>
 
         <p class="text-center text-xs text-slate-400">
-          Desenvolvido por Ailton, Renato, Erikis e Sonilton • MVP v1.0
+          MVP v1.0
         </p>
       </div>
     </div>
@@ -322,7 +322,7 @@
           </div>
         </section>
 
-        <!-- ==================== VIEW 2: PDV / REGISTRO DE VENDAS (RF05 & RF06) ==================== -->
+        <!-- ==================== VIEW 2: PDV / REGISTRO DE VENDAS  ==================== -->
         <section id="view-pdv" class="hidden space-y-6 animate-fade-in">
           <div>
             <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Caixa / Registro de Venda (PDV)</h2>
@@ -373,7 +373,7 @@
                 <!-- Preenchido via JS -->
               </div>
 
-              <!-- Totais e Calculadora de Troco (RF06) -->
+              <!-- Totais e Calculadora de Troco -->
               <div class="bg-slate-50 rounded-2xl p-4 space-y-3 border border-slate-200">
                 <div class="flex items-center justify-between">
                   <span class="text-base font-semibold text-slate-600">Total da Compra:</span>
@@ -618,7 +618,7 @@
           </div>
         </section>
 
-        <!-- ==================== VIEW 5: FORNECEDORES & PEDIDOS (RF02 & RF07) ==================== -->
+        <!-- ==================== VIEW 5: FORNECEDORES & PEDIDOS  ==================== -->
         <section id="view-fornecedores" class="hidden space-y-6 animate-fade-in">
           <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
             <div>
@@ -1214,7 +1214,7 @@
     }
 
     /**
-     * ==================== LÓGICA DO PDV / VENDAS (RF05 & RF06) ====================
+     * ==================== LÓGICA DO PDV / VENDAS  ====================
      */
     function renderPdvProducts() {
       const search = (document.getElementById('pdv-search')?.value || '').toLowerCase();
@@ -1502,7 +1502,7 @@
     }
 
     /**
-     * ==================== CRUD DE PRODUTOS (RF01) ====================
+     * ==================== CRUD DE PRODUTOS  ====================
      */
     function openProductForm(productId = null) {
       if (currentUser.role !== 'admin') {
@@ -1674,7 +1674,7 @@
     }
 
     /**
-     * ==================== MOVIMENTAÇÃO DE ESTOQUE (RF03 & RF04) ====================
+     * ==================== MOVIMENTAÇÃO DE ESTOQUE  ====================
      */
     function toggleMoveReason() {
       const type = document.querySelector('input[name="move-type"]:checked').value;
@@ -1770,7 +1770,7 @@
     }
 
     /**
-     * ==================== FORNECEDORES & PEDIDOS DE REPOSIÇÃO (RF02 & RF07) ====================
+     * ==================== FORNECEDORES & PEDIDOS DE REPOSIÇÃO  ====================
      */
     function populateSelectOptions() {
       const supSelects = ['prod-supplier', 'move-supplier', 'po-supplier'];
